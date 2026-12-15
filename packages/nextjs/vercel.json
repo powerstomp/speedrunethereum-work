@@ -1,5 +1,5 @@
 {
   "framework": "nextjs",
-  "installCommand": "npm pkg set 'resolutions.@coinbase/cdp-sdk=1.52.0' && yarn install",
+  "installCommand": "npm pkg set 'resolutions.@coinbase/cdp-sdk=1.52.0' 'resolutions.qr=0.5.5' && yarn install",
   "buildCommand": "rm -f node_modules/.bin/yarn && yarn build"
 }
