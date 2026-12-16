@@ -532,13 +532,13 @@ const deployedContracts = {
               internalType: "address",
             },
             {
-              name: "ethInput",
+              name: "tokenOutput",
               type: "uint256",
               indexed: false,
               internalType: "uint256",
             },
             {
-              name: "tokenOutput",
+              name: "ethInput",
               type: "uint256",
               indexed: false,
               internalType: "uint256",
@@ -724,7 +724,7 @@ const deployedContracts = {
   },
   11155111: {
     Balloons: {
-      address: "0xfbc667731dfdfd59ccf3cf8ed3d1436751100b61",
+      address: "0x76ea8add85ffd2469bcc49b2fa30fed6bdb732db",
       abi: [
         {
           type: "constructor",
@@ -1041,10 +1041,10 @@ const deployedContracts = {
         },
       ],
       inheritedFunctions: {},
-      deployedOnBlock: 12348499,
+      deployedOnBlock: 12348537,
     },
     DEX: {
-      address: "0x4dfb4c97170525243062ef683a67fc2ce243b163",
+      address: "0x207bd69f8350069c2a9ef0fd03b32ba358f9f29e",
       abi: [
         {
           type: "constructor",
@@ -1249,13 +1249,13 @@ const deployedContracts = {
               internalType: "address",
             },
             {
-              name: "ethInput",
+              name: "tokenOutput",
               type: "uint256",
               indexed: false,
               internalType: "uint256",
             },
             {
-              name: "tokenOutput",
+              name: "ethInput",
               type: "uint256",
               indexed: false,
               internalType: "uint256",
@@ -1436,7 +1436,7 @@ const deployedContracts = {
         },
       ],
       inheritedFunctions: {},
-      deployedOnBlock: 12348500,
+      deployedOnBlock: 12348538,
     },
   },
 } as const;
