@@ -15,6 +15,6 @@ contract DeployDiceGame is ScaffoldETHDeploy {
         console.logString(string.concat("RiggedRoll deployed at: ", vm.toString(address(riggedRoll))));
 
         // Please replace the text "Your Address" with your own address.
-        // riggedRoll.transferOwnership(Your Address);
+        riggedRoll.transferOwnership(0xD6FB5524101230ff34321F82a97e3E71Ad6F38Fd);
     }
 }
