@@ -7,7 +7,7 @@ import "./DeployHelpers.s.sol";
 
 contract DeployDiceGame is ScaffoldETHDeploy {
     function run() external ScaffoldEthDeployerRunner {
-        DiceGame diceGame = new DiceGame{ value: 0.05 ether }();
+        DiceGame diceGame = new DiceGame{ value: 0.005 ether }();
         console.logString(string.concat("DiceGame deployed at: ", vm.toString(address(diceGame))));
 
         // Uncomment to deploy RiggedRoll contract
@@ -15,6 +15,6 @@ contract DeployDiceGame is ScaffoldETHDeploy {
         console.logString(string.concat("RiggedRoll deployed at: ", vm.toString(address(riggedRoll))));
 
         // Please replace the text "Your Address" with your own address.
-        riggedRoll.transferOwnership(0xD6FB5524101230ff34321F82a97e3E71Ad6F38Fd);
+        // riggedRoll.transferOwnership(Your Address);
     }
 }
