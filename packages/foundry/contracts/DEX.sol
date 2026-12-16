@@ -29,7 +29,7 @@ contract DEX {
     /// Events /////
     ////////////////
 
-    event EthToTokenSwap(address swapper, uint256 ethInput, uint256 tokenOutput);
+    event EthToTokenSwap(address swapper, uint256 tokenOutput, uint256 ethInput);
     event TokenToEthSwap(address swapper, uint256 tokensInput, uint256 ethOutput);
     event LiquidityProvided(address liquidityProvider, uint256 liquidityMinted, uint256 ethInput, uint256 tokensInput);
     event LiquidityRemoved(address liquidityRemover, uint256 liquidityWithdrawn, uint256 tokensOutput, uint256 ethOutput);
@@ -77,7 +77,7 @@ contract DEX {
         tokenOutput = price(msg.value, ethReserve, tokenReserve);
 
         if (!token.transfer(msg.sender, tokenOutput)) revert TokenTransferFailed();
-        emit EthToTokenSwap(msg.sender, msg.value, tokenOutput);
+        emit EthToTokenSwap(msg.sender, tokenOutput, msg.value);
         return tokenOutput;
     }
 
